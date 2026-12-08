@@ -6,7 +6,7 @@ A committed one-thesis call: direction and target, a single 24-hour catalyst (sp
 
 ![make.fun](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94.svg)
 ![rank](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/Wibuhekeltzy/makefun-btc-tomorrow-call/rank.svg)
-![reward](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/reward.svg)
+![reward](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/Wibuhekeltzy/makefun-btc-tomorrow-call/reward.svg)
 
 Bounty: https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94
 
